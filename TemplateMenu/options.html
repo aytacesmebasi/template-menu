@@ -2,114 +2,462 @@
 <html>
 <head>
   <meta charset="utf-8">
-  <style>
-    body { font-family: sans-serif; padding: 30px; max-width: 500px; margin: auto; background: #f9f9f9; color: #333;}
-    h2 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
-    .section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px;}
-    .row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; }
-    label { font-size: 14px; font-weight: bold; cursor: pointer; }
-    select { padding: 8px; font-size: 14px; border-radius: 4px; border: 1px solid #ccc;}
-    button { background: #0078D7; color: white; border: none; padding: 10px 20px; font-size: 15px; border-radius: 5px; cursor: pointer; width: 100%; font-weight: bold;}
-    button:hover { background: #005a9e; }
-    #status { text-align: center; margin-top: 10px; color: green; font-weight: bold; display: none;}
-    
-    /* Atıf Bölümü Tasarımı (Yenilendi) */
-    .attribution-section { 
-      display: flex; 
-      align-items: center; 
-      gap: 20px; 
-      background: white; 
-      padding: 15px 20px; 
-      border-radius: 8px; 
-      box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
-      margin-top: 30px; 
-    }
-    .attribution-img { 
-      width: 45px; 
-      height: 45px; 
-      object-fit: contain; 
-      border-radius: 8px;
-    }
-    .attribution-text { 
-      display: flex; 
-      flex-direction: column; 
-      gap: 10px; 
-      font-size: 14px; /* Diğer etiketlerle aynı boyut */
-    }
-    .attribution-text a { 
-      color: #0078D7; 
-      text-decoration: none; 
-      font-weight: 500;
-    }
-    .attribution-text a:hover { 
-      text-decoration: underline; 
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Template Menu</title>
+  <link rel="stylesheet" href="options.css">
 </head>
 <body>
-  <h2 id="lbl-title">Ayarlar</h2>
+  <div class="app-shell">
+    <!-- Left Sidebar Navigation (Thunderbird / Chrome Settings standard) -->
+    <aside class="sidebar" aria-label="Settings Navigation">
+      <div class="brand-box">
+        <img src="menu.png" alt="Template Menu" class="brand-logo">
+        <div class="brand-meta">
+          <div class="brand-name" id="brand-name">Template Menu</div>
+          <span class="version-pill" id="brand-version">v5.0.0</span>
+        </div>
+      </div>
 
-  <div class="section">
-    <div class="row">
-      <label id="lbl-lang" for="lang">Dil / Language</label>
-      <select id="lang">
-        <option value="auto" id="lbl-auto">Auto (System)</option>
-        <option value="ar">العربية (Arabic)</option>
-        <option value="az">Azərbaycanca</option>
-        <option value="de">Deutsch</option>
-        <option value="en">English</option>
-        <option value="es">Español</option>
-        <option value="fr">Français</option>
-        <option value="hi">हिन्दी (Hindi)</option>
-        <option value="id">Bahasa Indonesia</option>
-        <option value="it">Italiano</option>
-        <option value="ja">日本語 (Japanese)</option>
-        <option value="kk">Қазақша</option>
-        <option value="ko">한국어 (Korean)</option>
-        <option value="ky">Кыргызча</option>
-        <option value="pt_BR">Português (BR)</option>
-        <option value="ru">Русский</option>
-        <option value="tr">Türkçe</option>
-        <option value="uk">Українська</option>
-        <option value="zh_CN">中文 (Simplified)</option>
-        <option value="zh_TW">繁體中文 (Traditional)</option>
-      </select>
-    </div>
+      <nav class="nav-groups" id="sidebar-nav">
+        <div class="nav-group">
+          <div class="nav-group-label" data-i18n="navGroupGeneral"></div>
+          <button type="button" class="nav-item active" data-section="appearance">
+            <span class="nav-icon" data-icon="sliders"></span>
+            <span data-i18n="navAppearance"></span>
+          </button>
+          <button type="button" class="nav-item" data-section="menu">
+            <span class="nav-icon" data-icon="list"></span>
+            <span data-i18n="navMenu"></span>
+          </button>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-label" data-i18n="navGroupTemplates"></div>
+          <button type="button" class="nav-item" data-section="behavior">
+            <span class="nav-icon" data-icon="zap"></span>
+            <span data-i18n="navBehavior"></span>
+          </button>
+          <button type="button" class="nav-item" data-section="custom-templates">
+            <span class="nav-icon" data-icon="file-plus"></span>
+            <span data-i18n="navCustomTemplates"></span>
+          </button>
+          <button type="button" class="nav-item" data-section="template-rules">
+            <span class="nav-icon" data-icon="target"></span>
+            <span data-i18n="navTemplateRules"></span>
+          </button>
+        </div>
+
+        <div class="nav-group">
+          <div class="nav-group-label" data-i18n="navGroupInfo"></div>
+          <button type="button" class="nav-item" data-section="about">
+            <span class="nav-icon" data-icon="info"></span>
+            <span data-i18n="navAbout"></span>
+          </button>
+          <button type="button" class="nav-item" data-section="faq">
+            <span class="nav-icon" data-icon="help-circle"></span>
+            <span data-i18n="navFaq"></span>
+          </button>
+          <button type="button" class="nav-item" data-section="shortcuts">
+            <span class="nav-icon" data-icon="keyboard"></span>
+            <span data-i18n="navShortcuts"></span>
+          </button>
+        </div>
+      </nav>
+    </aside>
+
+    <!-- Main Right Pane -->
+    <main class="content-pane">
+      <!-- 1. APPEARANCE & LANGUAGE -->
+      <section class="panel active" id="sec-appearance">
+        <header class="panel-header">
+          <h1 data-i18n="secAppearanceTitle"></h1>
+          <p data-i18n="secAppearanceDesc"></p>
+        </header>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="lang" class="cr-title" data-i18n="optLang"></label>
+              <div class="cr-desc" data-i18n="optLangDesc"></div>
+            </div>
+            <select id="lang" class="control-select"></select>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="darkMode" class="cr-title" data-i18n="optDark"></label>
+              <div class="cr-desc" data-i18n="optDarkDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="darkMode">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="compactMode" class="cr-title" data-i18n="optComp"></label>
+              <div class="cr-desc" data-i18n="optCompDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="compactMode">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="rememberFolders" class="cr-title" data-i18n="optRememberFolders"></label>
+              <div class="cr-desc" data-i18n="optRememberFoldersDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="rememberFolders">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="defaultFoldersOpen" class="cr-title" data-i18n="optDefaultFoldersOpen"></label>
+              <div class="cr-desc" data-i18n="optDefaultFoldersOpenDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="defaultFoldersOpen">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="sortOrder" class="cr-title" data-i18n="optSortOrder"></label>
+              <div class="cr-desc" data-i18n="optSortOrderDesc"></div>
+            </div>
+            <select id="sortOrder" class="control-select">
+              <option value="default" data-i18n="sortDefault"></option>
+              <option value="az" data-i18n="sortAZ"></option>
+              <option value="za" data-i18n="sortZA"></option>
+              <option value="newest" data-i18n="sortNewest"></option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. MENU & COUNTS -->
+      <section class="panel" id="sec-menu">
+        <header class="panel-header">
+          <h1 data-i18n="secMenuTitle"></h1>
+          <p data-i18n="secMenuDesc"></p>
+        </header>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="pinnedRecentsCount" class="cr-title" data-i18n="optPinnedRecents"></label>
+              <div class="cr-desc" data-i18n="optPinnedRecentsDesc"></div>
+            </div>
+            <input type="number" id="pinnedRecentsCount" class="control-num" min="0" max="10" step="1">
+          </div>
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="showRecents" class="cr-title" data-i18n="optRec"></label>
+              <div class="cr-desc" data-i18n="optRecDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="showRecents">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="maxRecents" class="cr-title" data-i18n="optMaxRecents"></label>
+              <div class="cr-desc" data-i18n="optMaxRecentsDesc"></div>
+            </div>
+            <input type="number" id="maxRecents" class="control-num" min="3" max="30" step="1">
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="showFavs" class="cr-title" data-i18n="optFav"></label>
+              <div class="cr-desc" data-i18n="optFavDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="showFavs">
+              <span class="slider"></span>
+            </label>
+          </div>
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="maxFavs" class="cr-title" data-i18n="optMaxFavs"></label>
+              <div class="cr-desc" data-i18n="optMaxFavsDesc"></div>
+            </div>
+            <input type="number" id="maxFavs" class="control-num" min="0" max="50" step="1">
+          </div>
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="showOpenNewBtn" class="cr-title" data-i18n="optShowOpenNew"></label>
+              <div class="cr-desc" data-i18n="optShowOpenNewDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="showOpenNewBtn">
+              <span class="slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <div class="cr-title" data-i18n="optClearRecents"></div>
+              <div class="cr-desc" data-i18n="optClearRecentsDesc"></div>
+            </div>
+            <button type="button" id="btn-clear-recents" class="btn btn-danger-outline" data-i18n="clearBtn"></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. APPLICATION RULES & PLACEHOLDERS -->
+      <section class="panel" id="sec-behavior">
+        <header class="panel-header">
+          <h1 data-i18n="secBehaviorTitle"></h1>
+          <p data-i18n="secBehaviorDesc"></p>
+        </header>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="recipientMode" class="cr-title" data-i18n="optRecipientMode"></label>
+              <div class="cr-desc" data-i18n="optRecipientModeDesc"></div>
+            </div>
+            <select id="recipientMode" class="control-select">
+              <option value="merge" data-i18n="recModeMerge"></option>
+              <option value="keep" data-i18n="recModeKeep"></option>
+              <option value="replace" data-i18n="recModeReplace"></option>
+            </select>
+          </div>
+
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="subjectMode" class="cr-title" data-i18n="optSubjectMode"></label>
+              <div class="cr-desc" data-i18n="optSubjectModeDesc"></div>
+            </div>
+            <select id="subjectMode" class="control-select">
+              <option value="ifEmpty" data-i18n="subjModeIfEmpty"></option>
+              <option value="replace" data-i18n="subjModeReplace"></option>
+              <option value="keep" data-i18n="subjModeKeep"></option>
+            </select>
+          </div>
+
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="bodyPosition" class="cr-title" data-i18n="optBodyPosition"></label>
+              <div class="cr-desc" data-i18n="optBodyPositionDesc"></div>
+            </div>
+            <select id="bodyPosition" class="control-select">
+              <option value="top" data-i18n="bodyPosTop"></option>
+              <option value="bottom" data-i18n="bodyPosBottom"></option>
+              <option value="replaceKeepSig" data-i18n="bodyPosReplaceKeepSig"></option>
+            </select>
+          </div>
+
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="separatorMode" class="cr-title" data-i18n="optSeparatorMode"></label>
+              <div class="cr-desc" data-i18n="optSeparatorModeDesc"></div>
+            </div>
+            <select id="separatorMode" class="control-select">
+              <option value="none" data-i18n="sepNone"></option>
+              <option value="blank" data-i18n="sepBlank"></option>
+              <option value="line" data-i18n="sepLine"></option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <label for="enablePlaceholders" class="cr-title" data-i18n="optEnablePlaceholders"></label>
+              <div class="cr-desc" data-i18n="optEnablePlaceholdersDesc"></div>
+            </div>
+            <label class="switch">
+              <input type="checkbox" id="enablePlaceholders">
+              <span class="slider"></span>
+            </label>
+          </div>
+
+          <div class="card-pad-block">
+            <div class="sub-heading" data-i18n="builtinVarsTitle"></div>
+            <div class="var-grid" id="builtin-vars-grid"></div>
+          </div>
+
+          <div class="card-pad-block border-top">
+            <div class="sub-heading" data-i18n="customVarsTitle"></div>
+            <div class="cr-desc" data-i18n="customVarsDesc"></div>
+            <div class="inline-form" id="custom-var-form">
+              <input type="text" id="cv-key" class="control-input" autocomplete="off">
+              <input type="text" id="cv-val" class="control-input" autocomplete="off">
+              <button type="button" id="btn-add-cv" class="btn btn-primary"></button>
+            </div>
+            <div id="custom-vars-list" class="item-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CUSTOM TEMPLATES (USER CAN ADD/EDIT/DELETE) -->
+      <section class="panel" id="sec-custom-templates">
+        <header class="panel-header">
+          <h1 data-i18n="secCustomTplTitle"></h1>
+          <p data-i18n="secCustomTplDesc"></p>
+        </header>
+
+        <div class="card card-pad">
+          <div class="editor-header">
+            <div class="sub-heading" id="tpl-editor-title"></div>
+            <button type="button" id="btn-tpl-reset-form" class="btn btn-secondary hidden" data-i18n="cancel"></button>
+          </div>
+
+          <form id="custom-tpl-form" class="tpl-form">
+            <input type="hidden" id="tpl-edit-id">
+            <div class="form-field">
+              <label for="tpl-subject" data-i18n="tplFieldSubject"></label>
+              <input type="text" id="tpl-subject" class="control-input" required>
+            </div>
+
+            <div class="form-grid-3">
+              <div class="form-field">
+                <label for="tpl-to" data-i18n="tplFieldTo"></label>
+                <input type="text" id="tpl-to" class="control-input" placeholder="a@example.com, b@example.com">
+              </div>
+              <div class="form-field">
+                <label for="tpl-cc" data-i18n="tplFieldCc"></label>
+                <input type="text" id="tpl-cc" class="control-input">
+              </div>
+              <div class="form-field">
+                <label for="tpl-bcc" data-i18n="tplFieldBcc"></label>
+                <input type="text" id="tpl-bcc" class="control-input">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <div class="field-label-bar">
+                <label for="tpl-body" data-i18n="tplFieldBody"></label>
+                <div class="chip-bar" id="tpl-placeholder-chips"></div>
+              </div>
+              <textarea id="tpl-body" class="control-textarea" rows="6"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="btn-tpl-save" class="btn btn-primary"></button>
+            </div>
+          </form>
+        </div>
+
+        <div class="card card-pad">
+          <div class="sub-heading" data-i18n="savedCustomTemplatesTitle"></div>
+          <div id="custom-templates-list" class="item-list"></div>
+        </div>
+      </section>
+
+      <!-- 5. PER-TEMPLATE BEHAVIOR RULES -->
+      <section class="panel" id="sec-template-rules">
+        <header class="panel-header">
+          <h1 data-i18n="secRulesTitle"></h1>
+          <p data-i18n="secRulesDesc"></p>
+        </header>
+
+        <div class="toolbar-row">
+          <input type="text" id="rules-search" class="control-input" autocomplete="off">
+          <button type="button" id="btn-refresh-rules" class="btn btn-secondary" data-i18n="refreshBtn"></button>
+          <button type="button" id="btn-reset-all-rules" class="btn btn-danger-outline" data-i18n="resetAllRulesBtn"></button>
+        </div>
+
+        <div id="rules-list" class="rules-list"></div>
+      </section>
+
+      <!-- 6. ABOUT & CHANGELOG -->
+      <section class="panel" id="sec-about">
+        <header class="panel-header">
+          <h1 data-i18n="secAboutTitle"></h1>
+          <p data-i18n="secAboutDesc"></p>
+        </header>
+
+        <div class="card card-pad about-hero">
+          <img src="menu.png" alt="Template Menu" class="about-logo">
+          <div class="about-hero-text">
+            <div class="about-title-row">
+              <strong>Template Menu</strong>
+              <span class="version-pill">v5.0.0</span>
+            </div>
+            <div class="cr-desc" data-i18n="extDesc"></div>
+            <div class="about-meta-line" id="about-compat-line"></div>
+          </div>
+        </div>
+
+        <!-- Changelog Section (Screenshot 2 style) -->
+        <div class="section-heading-row">
+          <span class="section-heading-icon" data-icon="clipboard"></span>
+          <h2 data-i18n="changelogTitle"></h2>
+        </div>
+        <div id="changelog-card" class="card changelog-card"></div>
+
+        <!-- Backup / Restore Settings -->
+        <div class="card">
+          <div class="cr-row">
+            <div class="cr-row-info">
+              <div class="cr-title" data-i18n="backupTitle"></div>
+              <div class="cr-desc" data-i18n="backupDesc"></div>
+            </div>
+            <div class="btn-group">
+              <button type="button" id="btn-export-json" class="btn btn-secondary"></button>
+              <button type="button" id="btn-import-json" class="btn btn-secondary"></button>
+              <input type="file" id="import-file-input" accept="application/json,.json" class="hidden">
+            </div>
+          </div>
+        </div>
+
+        <!-- Flaticon Attribution (required by license) -->
+        <div class="card attribution-section">
+          <img src="flaticon.png" alt="Flaticon Logo" class="attribution-img">
+          <div class="attribution-text">
+            <a href="https://www.flaticon.com/free-icons/dm" title="dm icons" target="_blank" rel="noopener noreferrer">Dm icons created by Rooman12 - Flaticon</a>
+            <a href="https://www.flaticon.com/free-icons/rebranding" title="rebranding icons" target="_blank" rel="noopener noreferrer">Rebranding icons created by Freepik - Flaticon</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="panel" id="sec-faq">
+        <header class="panel-header">
+          <h1 data-i18n="secFaqTitle"></h1>
+          <p data-i18n="secFaqDesc"></p>
+        </header>
+        <div id="faq-list" class="faq-list"></div>
+      </section>
+
+      <!-- 8. KEYBOARD SHORTCUTS -->
+      <section class="panel" id="sec-shortcuts">
+        <header class="panel-header">
+          <h1 data-i18n="secShortcutsTitle"></h1>
+          <p data-i18n="secShortcutsDesc"></p>
+        </header>
+
+        <div class="card">
+          <div id="shortcuts-table" class="shortcuts-table"></div>
+        </div>
+
+        <div class="card card-pad tip-card">
+          <div class="cr-title" data-i18n="shortcutCustomizeTitle"></div>
+          <div class="cr-desc" data-i18n="shortcutCustomizeDesc"></div>
+        </div>
+      </section>
+    </main>
   </div>
 
-  <div class="section">
-    <div class="row">
-      <label id="lbl-dark" for="darkMode">Karanlık Tema (Dark Mode)</label>
-      <input type="checkbox" id="darkMode">
-    </div>
-    <div class="row">
-      <label id="lbl-compact" for="compactMode">Sıkışık Görünüm (Compact Mode)</label>
-      <input type="checkbox" id="compactMode">
-    </div>
-  </div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 
-  <div class="section">
-    <div class="row">
-      <label id="lbl-recents" for="showRecents">"Son Kullanılanlar" Menüsünü Göster</label>
-      <input type="checkbox" id="showRecents">
-    </div>
-    <div class="row">
-      <label id="lbl-favs" for="showFavs">"Favoriler" Menüsünü Göster</label>
-      <input type="checkbox" id="showFavs">
-    </div>
-  </div>
-
-  <button id="saveBtn">Kaydet</button>
-  <div id="status">Kaydedildi!</div>
-
-  <div class="attribution-section">
-    <img src="flaticon.png" alt="Flaticon Logo" class="attribution-img">
-    <div class="attribution-text">
-      <a href="https://www.flaticon.com/free-icons/dm" title="dm icons" target="_blank">Dm icons created by Rooman12 - Flaticon</a>
-      <a href="https://www.flaticon.com/free-icons/rebranding" title="rebranding icons" target="_blank">Rebranding icons created by Freepik - Flaticon</a>
-    </div>
-  </div>
-
+  <script src="shared.js"></script>
   <script src="options.js"></script>
 </body>
 </html>
