@@ -3,36 +3,70 @@
 <head>
   <meta charset="utf-8">
   <style>
-    body { 
-      width: 250px; 
-      font-family: sans-serif; 
-      margin: 0; 
-      padding: 0; 
-      background: #f9f9f9; 
-    }
-    .menu-item { 
-      padding: 12px 15px; 
-      cursor: pointer; 
-      border-bottom: 1px solid #eee; 
-      font-size: 14px; 
-      color: #333;
-    }
-    .menu-item:hover { 
-      background-color: #e0e0e0; 
-    }
-    .info-text {
-      padding: 15px;
-      font-size: 13px;
-      color: #777;
-      text-align: center;
-    }
+    /* Temel Ayarlar - Çökme sorunu düzeltildi */
+    body { width: 320px; min-height: 150px; max-height: 550px; overflow-y: auto; overflow-x: hidden; font-family: sans-serif; margin: 0; padding: 0; background: #f9f9f9; color: #333; transition: background 0.2s, color 0.2s; position: relative;}
+    
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #c1c1c1; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #a8a8a8; }
+    
+    /* Arama Çubuğu */
+    #search-box { width: 100%; box-sizing: border-box; padding: 12px; border: none; border-bottom: 1px solid #ccc; outline: none; font-size: 14px; position: sticky; top: 0; background: white; z-index: 10; color: #333;}
+    
+    /* Klasörler ve Satırlar */
+    #top-recents { border-bottom: 3px solid #e0e0e0; }
+    .folder { border-bottom: 1px solid #eee; }
+    .folder-name { padding: 12px 15px; background: #e8eaed; cursor: pointer; font-weight: bold; font-size: 13px; display: flex; justify-content: space-between; user-select: none;}
+    .folder-name:hover { background: #dcdcdc; }
+    .folder-name::after { content: '▼'; font-size: 10px; color: #777;}
+    .folder.collapsed .folder-name::after { content: '▶'; }
+    .folder-content { display: block; }
+    .folder.collapsed .folder-content { display: none; }
+    
+    .menu-item { padding: 10px 15px 10px 20px; cursor: pointer; border-bottom: 1px solid #f5f5f5; display: flex; justify-content: space-between; align-items: center; }
+    .menu-item:hover { background-color: #c8e6c9; }
+    .menu-item-left { display: flex; align-items: center; gap: 8px; font-size: 13px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;}
+    .menu-item-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    
+    .star-btn { font-size: 16px; color: #ccc; cursor: pointer; }
+    .star-btn.active { color: #f5b041; }
+    .star-btn:hover { transform: scale(1.2); }
+    .attach-icon { font-size: 14px; color: #666; }
+    .info-text { padding: 15px; font-size: 13px; color: #777; text-align: center; }
+    .hidden { display: none !important; }
+
+    /* Ayarlar Butonu (En Alt Sabit) */
+    #settings-bar { padding: 12px; text-align: center; background: #eee; border-top: 1px solid #ddd; cursor: pointer; font-size: 13px; font-weight: bold; position: sticky; bottom: 0; z-index: 10;}
+    #settings-bar:hover { background: #e0e0e0; }
+
+    /* KARANLIK TEMA (DARK MODE) */
+    body.dark-mode { background: #1e1e1e; color: #eee; }
+    body.dark-mode #search-box { background: #1e1e1e; color: #eee; border-color: #444; }
+    body.dark-mode #top-recents { border-color: #333; }
+    body.dark-mode .folder { border-color: #333; }
+    body.dark-mode .folder-name { background: #2a2a2a; color: #eee; }
+    body.dark-mode .folder-name:hover { background: #3a3a3a; }
+    body.dark-mode .menu-item { border-color: #2a2a2a; }
+    body.dark-mode .menu-item:hover { background-color: #2d4a22; color: #fff;}
+    body.dark-mode #settings-bar { background: #2a2a2a; border-color: #444; color: #ccc; }
+    body.dark-mode #settings-bar:hover { background: #3a3a3a; }
+
+    /* SIKIŞIK GÖRÜNÜM (COMPACT MODE) */
+    body.compact-mode .folder-name { padding: 8px 10px; font-size: 12px; }
+    body.compact-mode .menu-item { padding: 6px 10px 6px 15px; }
+    body.compact-mode .menu-item-left { font-size: 12px; }
+    body.compact-mode #search-box { padding: 8px; font-size: 13px; }
   </style>
 </head>
 <body>
+  <input type="text" id="search-box">
+  <div id="top-recents"></div>
   <div id="menu-container">
-    <div class="info-text">Şablonlar yükleniyor...</div>
+    <div class="info-text" id="lbl-loading"></div>
   </div>
-
+  <div id="settings-bar"><span id="lbl-settings"></span></div>
+  
   <script src="popup.js"></script>
 </body>
 </html>

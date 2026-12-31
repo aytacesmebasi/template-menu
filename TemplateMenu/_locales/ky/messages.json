@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Калыптарыңызды башкарыңыз."},
+  "search": {"message": "Калыпты издөө..."},
+  "loading": {"message": "Жүктөлүүдө..."},
+  "empty": {"message": "- Бош -"},
+  "noTemp": {"message": "Калыптар табылган жок."},
+  "recent": {"message": "🕰️ Акыркы"},
+  "fav": {"message": "⭐ Сүйүктүүлөр"},
+  "settings": {"message": "⚙️ Жөндөөлөр"},
+  "optTitle": {"message": "Жөндөөлөр"},
+  "optLang": {"message": "Тил"},
+  "optAuto": {"message": "Авто (Система)"},
+  "optDark": {"message": "Караңгы режим"},
+  "optComp": {"message": "Ыкчам режим"},
+  "optRec": {"message": "'Акыркы' көрсөтүү"},
+  "optFav": {"message": "'Сүйүктүүлөр' көрсөтүү"},
+  "save": {"message": "Сактоо"},
+  "saved": {"message": "Сакталды!"}
+}

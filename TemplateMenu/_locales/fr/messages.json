@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Gérez vos modèles."},
+  "search": {"message": "Rechercher des modèles..."},
+  "loading": {"message": "Chargement des modèles..."},
+  "empty": {"message": "- Vide -"},
+  "noTemp": {"message": "Aucun modèle trouvé."},
+  "recent": {"message": "🕰️ Récents"},
+  "fav": {"message": "⭐ Favoris"},
+  "settings": {"message": "⚙️ Paramètres"},
+  "optTitle": {"message": "Paramètres de Template Menu"},
+  "optLang": {"message": "Langue"},
+  "optAuto": {"message": "Auto (Système)"},
+  "optDark": {"message": "Mode sombre"},
+  "optComp": {"message": "Mode compact"},
+  "optRec": {"message": "Afficher 'Récents'"},
+  "optFav": {"message": "Afficher 'Favoris'"},
+  "save": {"message": "Enregistrer"},
+  "saved": {"message": "Enregistré !"}
+}

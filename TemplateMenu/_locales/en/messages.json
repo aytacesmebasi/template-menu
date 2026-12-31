@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Manage and apply your templates."},
+  "search": {"message": "Search templates..."},
+  "loading": {"message": "Loading templates..."},
+  "empty": {"message": "- Empty -"},
+  "noTemp": {"message": "No templates found."},
+  "recent": {"message": "🕰️ Recent"},
+  "fav": {"message": "⭐ Favorites"},
+  "settings": {"message": "⚙️ Settings"},
+  "optTitle": {"message": "Template Menu Settings"},
+  "optLang": {"message": "Language"},
+  "optAuto": {"message": "Auto (System Language)"},
+  "optDark": {"message": "Dark Mode"},
+  "optComp": {"message": "Compact Mode"},
+  "optRec": {"message": "Show 'Recent' Menu"},
+  "optFav": {"message": "Show 'Favorites' Menu"},
+  "save": {"message": "Save"},
+  "saved": {"message": "Saved!"}
+}

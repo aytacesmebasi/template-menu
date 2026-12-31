@@ -1,5 +1,5 @@
-# Template Menu (v1.2.0)
+# Template Menu (v4.0.0)
 
-Initial Thunderbird / Betterbird MailExtension release listing items from the `Templates` folder in a toolbar popup menu.
+19-language Thunderbird & Betterbird extension with live search, Favorites, Recents, Dark Mode, Compact Mode, attachment indicator, and `Alt+Shift+T` shortcut.
 
 - Official Thunderbird Add-ons Store: https://addons.thunderbird.net/thunderbird/addon/template-menu/

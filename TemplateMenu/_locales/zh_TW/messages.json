@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "管理您的範本。"},
+  "search": {"message": "搜尋範本..."},
+  "loading": {"message": "正在載入..."},
+  "empty": {"message": "- 空 -"},
+  "noTemp": {"message": "未找到範本。"},
+  "recent": {"message": "🕰️ 最近使用"},
+  "fav": {"message": "⭐ 收藏夾"},
+  "settings": {"message": "⚙️ 設定"},
+  "optTitle": {"message": "設定"},
+  "optLang": {"message": "語言"},
+  "optAuto": {"message": "自動 (系統)"},
+  "optDark": {"message": "深色模式"},
+  "optComp": {"message": "緊湊模式"},
+  "optRec": {"message": "顯示「最近使用」"},
+  "optFav": {"message": "顯示「收藏夾」"},
+  "save": {"message": "儲存"},
+  "saved": {"message": "已儲存！"}
+}

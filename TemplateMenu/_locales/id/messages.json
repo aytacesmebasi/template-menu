@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Kelola templat Anda."},
+  "search": {"message": "Cari templat..."},
+  "loading": {"message": "Memuat..."},
+  "empty": {"message": "- Kosong -"},
+  "noTemp": {"message": "Templat tidak ditemukan."},
+  "recent": {"message": "🕰️ Terkini"},
+  "fav": {"message": "⭐ Favorit"},
+  "settings": {"message": "⚙️ Pengaturan"},
+  "optTitle": {"message": "Pengaturan"},
+  "optLang": {"message": "Bahasa"},
+  "optAuto": {"message": "Otomatis"},
+  "optDark": {"message": "Mode Gelap"},
+  "optComp": {"message": "Mode Kompak"},
+  "optRec": {"message": "Tampilkan 'Terkini'"},
+  "optFav": {"message": "Tampilkan 'Favorit'"},
+  "save": {"message": "Simpan"},
+  "saved": {"message": "Tersimpan!"}
+}

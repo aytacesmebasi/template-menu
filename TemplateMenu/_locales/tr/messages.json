@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Şablonlarınızı yönetin ve uygulayın."},
+  "search": {"message": "Şablon ara..."},
+  "loading": {"message": "Şablonlar yükleniyor..."},
+  "empty": {"message": "- Boş -"},
+  "noTemp": {"message": "Hiç şablon bulunamadı."},
+  "recent": {"message": "🕰️ Son Kullanılanlar"},
+  "fav": {"message": "⭐ Favoriler"},
+  "settings": {"message": "⚙️ Ayarlar"},
+  "optTitle": {"message": "Template Menu Ayarları"},
+  "optLang": {"message": "Dil (Language)"},
+  "optAuto": {"message": "Otomatik (Sistem Dili)"},
+  "optDark": {"message": "Karanlık Tema (Dark Mode)"},
+  "optComp": {"message": "Sıkışık Görünüm (Compact Mode)"},
+  "optRec": {"message": "'Son Kullanılanlar' Menüsünü Göster"},
+  "optFav": {"message": "'Favoriler' Menüsünü Göster"},
+  "save": {"message": "Kaydet"},
+  "saved": {"message": "Kaydedildi!"}
+}

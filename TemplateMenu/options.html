@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: sans-serif; padding: 30px; max-width: 500px; margin: auto; background: #f9f9f9; color: #333;}
+    h2 { border-bottom: 2px solid #ccc; padding-bottom: 10px; }
+    .section { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-bottom: 20px;}
+    .row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px; }
+    label { font-size: 14px; font-weight: bold; cursor: pointer; }
+    select { padding: 8px; font-size: 14px; border-radius: 4px; border: 1px solid #ccc;}
+    button { background: #0078D7; color: white; border: none; padding: 10px 20px; font-size: 15px; border-radius: 5px; cursor: pointer; width: 100%; font-weight: bold;}
+    button:hover { background: #005a9e; }
+    #status { text-align: center; margin-top: 10px; color: green; font-weight: bold; display: none;}
+    
+    /* Atıf Bölümü Tasarımı (Yenilendi) */
+    .attribution-section { 
+      display: flex; 
+      align-items: center; 
+      gap: 20px; 
+      background: white; 
+      padding: 15px 20px; 
+      border-radius: 8px; 
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1); 
+      margin-top: 30px; 
+    }
+    .attribution-img { 
+      width: 45px; 
+      height: 45px; 
+      object-fit: contain; 
+      border-radius: 8px;
+    }
+    .attribution-text { 
+      display: flex; 
+      flex-direction: column; 
+      gap: 10px; 
+      font-size: 14px; /* Diğer etiketlerle aynı boyut */
+    }
+    .attribution-text a { 
+      color: #0078D7; 
+      text-decoration: none; 
+      font-weight: 500;
+    }
+    .attribution-text a:hover { 
+      text-decoration: underline; 
+    }
+  </style>
+</head>
+<body>
+  <h2 id="lbl-title">Ayarlar</h2>
+
+  <div class="section">
+    <div class="row">
+      <label id="lbl-lang" for="lang">Dil / Language</label>
+      <select id="lang">
+        <option value="auto" id="lbl-auto">Auto (System)</option>
+        <option value="ar">العربية (Arabic)</option>
+        <option value="az">Azərbaycanca</option>
+        <option value="de">Deutsch</option>
+        <option value="en">English</option>
+        <option value="es">Español</option>
+        <option value="fr">Français</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+        <option value="id">Bahasa Indonesia</option>
+        <option value="it">Italiano</option>
+        <option value="ja">日本語 (Japanese)</option>
+        <option value="kk">Қазақша</option>
+        <option value="ko">한국어 (Korean)</option>
+        <option value="ky">Кыргызча</option>
+        <option value="pt_BR">Português (BR)</option>
+        <option value="ru">Русский</option>
+        <option value="tr">Türkçe</option>
+        <option value="uk">Українська</option>
+        <option value="zh_CN">中文 (Simplified)</option>
+        <option value="zh_TW">繁體中文 (Traditional)</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="row">
+      <label id="lbl-dark" for="darkMode">Karanlık Tema (Dark Mode)</label>
+      <input type="checkbox" id="darkMode">
+    </div>
+    <div class="row">
+      <label id="lbl-compact" for="compactMode">Sıkışık Görünüm (Compact Mode)</label>
+      <input type="checkbox" id="compactMode">
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="row">
+      <label id="lbl-recents" for="showRecents">"Son Kullanılanlar" Menüsünü Göster</label>
+      <input type="checkbox" id="showRecents">
+    </div>
+    <div class="row">
+      <label id="lbl-favs" for="showFavs">"Favoriler" Menüsünü Göster</label>
+      <input type="checkbox" id="showFavs">
+    </div>
+  </div>
+
+  <button id="saveBtn">Kaydet</button>
+  <div id="status">Kaydedildi!</div>
+
+  <div class="attribution-section">
+    <img src="flaticon.png" alt="Flaticon Logo" class="attribution-img">
+    <div class="attribution-text">
+      <a href="https://www.flaticon.com/free-icons/dm" title="dm icons" target="_blank">Dm icons created by Rooman12 - Flaticon</a>
+      <a href="https://www.flaticon.com/free-icons/rebranding" title="rebranding icons" target="_blank">Rebranding icons created by Freepik - Flaticon</a>
+    </div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

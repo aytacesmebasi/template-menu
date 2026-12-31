@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "テンプレートを管理します。"},
+  "search": {"message": "テンプレートを検索..."},
+  "loading": {"message": "読み込み中..."},
+  "empty": {"message": "- 空 -"},
+  "noTemp": {"message": "見つかりません。"},
+  "recent": {"message": "🕰️ 最近"},
+  "fav": {"message": "⭐ お気に入り"},
+  "settings": {"message": "⚙️ 設定"},
+  "optTitle": {"message": "設定"},
+  "optLang": {"message": "言語"},
+  "optAuto": {"message": "自動"},
+  "optDark": {"message": "ダークモード"},
+  "optComp": {"message": "コンパクトモード"},
+  "optRec": {"message": "「最近」を表示"},
+  "optFav": {"message": "「お気に入り」を表示"},
+  "save": {"message": "保存"},
+  "saved": {"message": "保存しました！"}
+}

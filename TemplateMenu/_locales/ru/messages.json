@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Управляйте своими шаблонами."},
+  "search": {"message": "Поиск шаблонов..."},
+  "loading": {"message": "Загрузка шаблонов..."},
+  "empty": {"message": "- Пусто -"},
+  "noTemp": {"message": "Шаблоны не найдены."},
+  "recent": {"message": "🕰️ Недавние"},
+  "fav": {"message": "⭐ Избранное"},
+  "settings": {"message": "⚙️ Настройки"},
+  "optTitle": {"message": "Настройки Template Menu"},
+  "optLang": {"message": "Язык"},
+  "optAuto": {"message": "Авто (Система)"},
+  "optDark": {"message": "Темный режим"},
+  "optComp": {"message": "Компактный режим"},
+  "optRec": {"message": "Показывать 'Недавние'"},
+  "optFav": {"message": "Показывать 'Избранное'"},
+  "save": {"message": "Сохранить"},
+  "saved": {"message": "Сохранено!"}
+}

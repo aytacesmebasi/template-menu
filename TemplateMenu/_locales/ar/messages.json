@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "إدارة القوالب الخاصة بك."},
+  "search": {"message": "البحث عن قوالب..."},
+  "loading": {"message": "جاري التحميل..."},
+  "empty": {"message": "- فارغ -"},
+  "noTemp": {"message": "لم يتم العثور على قوالب."},
+  "recent": {"message": "🕰️ الأخيرة"},
+  "fav": {"message": "⭐ المفضلة"},
+  "settings": {"message": "⚙️ الإعدادات"},
+  "optTitle": {"message": "الإعدادات"},
+  "optLang": {"message": "اللغة"},
+  "optAuto": {"message": "تلقائي"},
+  "optDark": {"message": "الوضع الداكن"},
+  "optComp": {"message": "وضع مدمج"},
+  "optRec": {"message": "إظهار 'الأخيرة'"},
+  "optFav": {"message": "إظهار 'المفضلة'"},
+  "save": {"message": "حفظ"},
+  "saved": {"message": "تم الحفظ!"}
+}

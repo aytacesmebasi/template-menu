@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Administra tus plantillas."},
+  "search": {"message": "Buscar plantillas..."},
+  "loading": {"message": "Cargando plantillas..."},
+  "empty": {"message": "- Vacío -"},
+  "noTemp": {"message": "No se encontraron plantillas."},
+  "recent": {"message": "🕰️ Recientes"},
+  "fav": {"message": "⭐ Favoritos"},
+  "settings": {"message": "⚙️ Configuración"},
+  "optTitle": {"message": "Configuración de Template Menu"},
+  "optLang": {"message": "Idioma"},
+  "optAuto": {"message": "Auto (Sistema)"},
+  "optDark": {"message": "Modo oscuro"},
+  "optComp": {"message": "Modo compacto"},
+  "optRec": {"message": "Mostrar 'Recientes'"},
+  "optFav": {"message": "Mostrar 'Favoritos'"},
+  "save": {"message": "Guardar"},
+  "saved": {"message": "¡Guardado!"}
+}

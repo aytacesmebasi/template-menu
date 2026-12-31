@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Şablonlarınızı idarə edin."},
+  "search": {"message": "Şablon axtar..."},
+  "loading": {"message": "Şablonlar yüklənir..."},
+  "empty": {"message": "- Boş -"},
+  "noTemp": {"message": "Şablon tapılmadı."},
+  "recent": {"message": "🕰️ Son istifadə edilənlər"},
+  "fav": {"message": "⭐ Seçilmişlər"},
+  "settings": {"message": "⚙️ Ayarlar"},
+  "optTitle": {"message": "Ayarlar"},
+  "optLang": {"message": "Dil (Language)"},
+  "optAuto": {"message": "Avtomatik (Sistem)"},
+  "optDark": {"message": "Qaranlıq rejim"},
+  "optComp": {"message": "Kompakt rejim"},
+  "optRec": {"message": "'Son istifadə edilənlər' göstər"},
+  "optFav": {"message": "'Seçilmişlər' göstər"},
+  "save": {"message": "Yadda saxla"},
+  "saved": {"message": "Saxlanıldı!"}
+}

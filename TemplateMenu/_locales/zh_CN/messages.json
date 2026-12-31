@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "管理您的模板。"},
+  "search": {"message": "搜索模板..."},
+  "loading": {"message": "正在加载..."},
+  "empty": {"message": "- 空 -"},
+  "noTemp": {"message": "未找到模板。"},
+  "recent": {"message": "🕰️ 最近使用"},
+  "fav": {"message": "⭐ 收藏夹"},
+  "settings": {"message": "⚙️ 设置"},
+  "optTitle": {"message": "设置"},
+  "optLang": {"message": "语言"},
+  "optAuto": {"message": "自动 (系统)"},
+  "optDark": {"message": "深色模式"},
+  "optComp": {"message": "紧凑模式"},
+  "optRec": {"message": "显示“最近使用”"},
+  "optFav": {"message": "显示“收藏夹”"},
+  "save": {"message": "保存"},
+  "saved": {"message": "已保存！"}
+}

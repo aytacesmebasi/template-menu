@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Керуйте своїми шаблонами."},
+  "search": {"message": "Пошук шаблонів..."},
+  "loading": {"message": "Завантаження..."},
+  "empty": {"message": "- Порожньо -"},
+  "noTemp": {"message": "Шаблони не знайдено."},
+  "recent": {"message": "🕰️ Нещодавні"},
+  "fav": {"message": "⭐ Обране"},
+  "settings": {"message": "⚙️ Налаштування"},
+  "optTitle": {"message": "Налаштування"},
+  "optLang": {"message": "Мова"},
+  "optAuto": {"message": "Авто (Система)"},
+  "optDark": {"message": "Темний режим"},
+  "optComp": {"message": "Компактний режим"},
+  "optRec": {"message": "Показувати 'Нещодавні'"},
+  "optFav": {"message": "Показувати 'Обране'"},
+  "save": {"message": "Зберегти"},
+  "saved": {"message": "Збережено!"}
+}

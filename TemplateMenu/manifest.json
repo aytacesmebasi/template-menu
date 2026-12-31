@@ -1,25 +1,42 @@
 {
   "manifest_version": 2,
-  "name": "Banka İşlemleri Şablonları",
-  "description": "Betterbird Şablonlar klasöründeki mailleri menü olarak listeler",
-  "version": "1.2",
+  "name": "__MSG_extName__",
+  "description": "__MSG_extDesc__",
+  "version": "4.0",
+  "default_locale": "en",
   "browser_specific_settings": {
     "gecko": {
-      "id": "banka-sablon-menu@kooperatif.local",
+      "id": "template-menu@kooperatif.local",
       "strict_min_version": "115.0"
     }
   },
+  "icons": {
+    "512": "menu.png"
+  },
   "browser_action": {
-    "default_title": "Banka Şablonları (Yeni Mail Olarak Aç)",
+    "default_title": "Template Menu",
+    "default_icon": "menu.png",
     "default_popup": "popup.html"
   },
   "compose_action": {
-    "default_title": "Açık Pencereye Şablon Uygula",
-    "default_popup": "compose_popup.html"
+    "default_title": "Template Menu",
+    "default_icon": "menu.png",
+    "default_popup": "popup.html"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "commands": {
+    "_execute_compose_action": {
+      "suggested_key": { "default": "Alt+Shift+T" },
+      "description": "Open Template Menu"
+    }
   },
   "permissions": [
     "compose",
     "accountsRead",
-    "messagesRead"
+    "messagesRead",
+    "storage"
   ]
 }

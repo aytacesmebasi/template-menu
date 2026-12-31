@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "अपने टेम्प्लेट प्रबंधित करें।"},
+  "search": {"message": "टेम्प्लेट खोजें..."},
+  "loading": {"message": "लोड हो रहा है..."},
+  "empty": {"message": "- खाली -"},
+  "noTemp": {"message": "कोई टेम्प्लेट नहीं मिला।"},
+  "recent": {"message": "🕰️ हाल ही के"},
+  "fav": {"message": "⭐ पसंदीदा"},
+  "settings": {"message": "⚙️ सेटिंग्स"},
+  "optTitle": {"message": "सेटिंग्स"},
+  "optLang": {"message": "भाषा"},
+  "optAuto": {"message": "स्वचालित"},
+  "optDark": {"message": "डार्क मोड"},
+  "optComp": {"message": "कॉम्पैक्ट मोड"},
+  "optRec": {"message": "'हाल ही के' दिखाएँ"},
+  "optFav": {"message": "'पसंदीदा' दिखाएँ"},
+  "save": {"message": "सहेजें"},
+  "saved": {"message": "सहेजा गया!"}
+}

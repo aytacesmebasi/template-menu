@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Үлгілеріңізді басқарыңыз."},
+  "search": {"message": "Үлгіні іздеу..."},
+  "loading": {"message": "Жүктелуде..."},
+  "empty": {"message": "- Бос -"},
+  "noTemp": {"message": "Үлгілер табылмады."},
+  "recent": {"message": "🕰️ Соңғы"},
+  "fav": {"message": "⭐ Таңдаулылар"},
+  "settings": {"message": "⚙️ Параметрлер"},
+  "optTitle": {"message": "Параметрлер"},
+  "optLang": {"message": "Тіл"},
+  "optAuto": {"message": "Авто (Жүйе)"},
+  "optDark": {"message": "Қараңғы режим"},
+  "optComp": {"message": "Ықшам режим"},
+  "optRec": {"message": "'Соңғы' көрсету"},
+  "optFav": {"message": "'Таңдаулылар' көрсету"},
+  "save": {"message": "Сақтау"},
+  "saved": {"message": "Сақталды!"}
+}

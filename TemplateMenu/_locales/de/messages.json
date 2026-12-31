@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "Verwalten Sie Ihre Vorlagen."},
+  "search": {"message": "Vorlagen suchen..."},
+  "loading": {"message": "Vorlagen werden geladen..."},
+  "empty": {"message": "- Leer -"},
+  "noTemp": {"message": "Keine Vorlagen gefunden."},
+  "recent": {"message": "🕰️ Kürzlich"},
+  "fav": {"message": "⭐ Favoriten"},
+  "settings": {"message": "⚙️ Einstellungen"},
+  "optTitle": {"message": "Template Menu Einstellungen"},
+  "optLang": {"message": "Sprache"},
+  "optAuto": {"message": "Auto (Systemsprache)"},
+  "optDark": {"message": "Dunkler Modus"},
+  "optComp": {"message": "Kompaktmodus"},
+  "optRec": {"message": "Menü 'Kürzlich' anzeigen"},
+  "optFav": {"message": "Menü 'Favoriten' anzeigen"},
+  "save": {"message": "Speichern"},
+  "saved": {"message": "Gespeichert!"}
+}

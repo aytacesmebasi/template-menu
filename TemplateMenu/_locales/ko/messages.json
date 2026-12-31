@@ -1,0 +1,20 @@
+{
+  "extName": {"message": "Template Menu"},
+  "extDesc": {"message": "템플릿을 관리합니다."},
+  "search": {"message": "템플릿 검색..."},
+  "loading": {"message": "로딩 중..."},
+  "empty": {"message": "- 비어 있음 -"},
+  "noTemp": {"message": "템플릿이 없습니다."},
+  "recent": {"message": "🕰️ 최근 항목"},
+  "fav": {"message": "⭐ 즐겨찾기"},
+  "settings": {"message": "⚙️ 설정"},
+  "optTitle": {"message": "설정"},
+  "optLang": {"message": "언어"},
+  "optAuto": {"message": "자동"},
+  "optDark": {"message": "다크 모드"},
+  "optComp": {"message": "컴팩트 모드"},
+  "optRec": {"message": "'최근 항목' 표시"},
+  "optFav": {"message": "'즐겨찾기' 표시"},
+  "save": {"message": "저장"},
+  "saved": {"message": "저장됨!"}
+}
